@@ -1,0 +1,133 @@
+body{
+    margin: 0;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px; /*trên dưới và trái phải -> clean */
+    background-color: white;
+}
+
+.logo,
+.menu,
+.button{
+    background-color: #e2e2e2;
+    padding: 10px 20px;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: 400;
+}
+
+.menu{
+    flex: 1; /*Tuong duong thuoc tinh flex-grow, flex-shrink va flex-basis
+    Giup cho khoi div nay no ra het ko gian con lai */
+    margin: 0 20px;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    /* align-items: flex-start; */
+    align-items: center;
+    gap: 40px;
+    padding: 40px;
+    background-color: #f1f1f1;
+}
+
+.content,
+.image{
+    background-color: #e2e2e2;
+    display: flex;
+    align-items: center;
+    border-radius: 10px;
+    justify-content: center;
+}
+
+.content{
+    width: 400px;
+    height: 300px;
+}
+.image{
+    width: 600px;
+    height: 600px;
+}
+
+.container2{
+    padding: 30px;
+    background-color: white;
+}
+
+.titlemain{
+    background-color: white;
+    text-align: center;
+    display:flex;
+    justify-content: center;
+}
+.titlemain2{
+    text-align: center;
+    display:flex;
+    justify-content: center;
+}
+.title{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 15px;
+    background-color: #e2e2e2;
+    border-radius: 10px;
+    width: 600px;
+    height: 35px;
+
+}
+
+.multip{
+    display: flex;
+    justify-content: center;
+    padding: 20px 40px;
+}
+
+.item{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 20px;
+    background-color: #e2e2e2;
+    border-radius: 10px;
+    width: 1500px;
+    height: 500px;
+}
+
+.container3{
+    background-color: #f1f1f1;
+    padding: 30px;
+}
+
+.multip2{
+    display: flex;
+    justify-content: center;
+}
+.item2{
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 25px;
+    background-color: #e2e2e2;
+    width: 450px;
+    height: 300px;
+}
+.container4{
+    padding: 30px;
+}
+
+.footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    background-color: #e2e2e2;
+}
